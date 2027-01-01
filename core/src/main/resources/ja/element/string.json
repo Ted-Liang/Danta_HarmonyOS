@@ -1,0 +1,26 @@
+{
+  "string": [
+    {"name": "core_timeout", "value": "接続がタイムアウトしました"},
+    {"name": "core_offline", "value": "サービスに接続できません"},
+    {"name": "core_success", "value": "成功"},
+    {"name": "core_sign_in", "value": "もう一度ログインしてください"},
+    {"name": "core_unavailable", "value": "現在サービスを利用できません"},
+    {"name": "core_empty", "value": "サービスの応答が空です"},
+    {"name": "core_invalid", "value": "応答の形式が正しくありません"},
+    {"name": "core_clear_draft", "value": "下書きを削除できません"},
+    {"name": "core_save_draft", "value": "下書きを保存できません。空き容量を確認してください"},
+    {"name": "core_campus", "value": "学内ネットワークに接続するか復旦 UIS でログインしてください"},
+    {"name": "core_verify_action", "value": "本人確認"},
+    {"name": "core_login_action", "value": "再ログイン"},
+    {"name": "core_failed", "value": "処理に失敗しました。後でもう一度お試しください"},
+    {"name": "core_weekdays", "value": "月 火 水 木 金 土 日"},
+    {"name": "core_days", "value": "月 火 水 木 金 土 日"},
+    {"name": "core_date", "value": "%1$d月%2$d日"},
+    {"name": "core_day", "value": "%1$d日"},
+    {"name": "core_dates", "value": "%1$s～%2$s"},
+    {"name": "core_year", "value": "%1$d年"},
+    {"name": "core_month", "value": "%1$d月"},
+    {"name": "core_full_date", "value": "%1$d年%2$s"},
+    {"name": "core_join", "value": "、"}
+  ]
+}

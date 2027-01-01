@@ -1,0 +1,26 @@
+{
+  "string": [
+    {"name": "core_timeout", "value": "连接超时"},
+    {"name": "core_offline", "value": "无法连接服务"},
+    {"name": "core_success", "value": "请求成功"},
+    {"name": "core_sign_in", "value": "请重新登录"},
+    {"name": "core_unavailable", "value": "服务暂时无法处理请求"},
+    {"name": "core_empty", "value": "服务返回的内容为空"},
+    {"name": "core_invalid", "value": "返回内容格式有误"},
+    {"name": "core_clear_draft", "value": "草稿清理失败"},
+    {"name": "core_save_draft", "value": "草稿保存失败，请检查存储空间"},
+    {"name": "core_campus", "value": "当前网络无法直连，请连接校园网或先登录复旦 UIS"},
+    {"name": "core_verify_action", "value": "验证身份"},
+    {"name": "core_login_action", "value": "重新登录"},
+    {"name": "core_failed", "value": "操作未完成，请稍后重试"},
+    {"name": "core_weekdays", "value": "周一 周二 周三 周四 周五 周六 周日"},
+    {"name": "core_days", "value": "一 二 三 四 五 六 日"},
+    {"name": "core_date", "value": "%1$d月%2$d日"},
+    {"name": "core_day", "value": "%1$d日"},
+    {"name": "core_dates", "value": "%1$s 至 %2$s"},
+    {"name": "core_year", "value": "%1$d年"},
+    {"name": "core_month", "value": "%1$d月"},
+    {"name": "core_full_date", "value": "%1$d年%2$s"},
+    {"name": "core_join", "value": "、"}
+  ]
+}

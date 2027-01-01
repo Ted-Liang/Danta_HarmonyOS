@@ -1,0 +1,21 @@
+{
+  "string": [
+    {"name": "design_blue", "value": "海蓝"},
+    {"name": "design_violet", "value": "紫罗兰"},
+    {"name": "design_lake", "value": "湖蓝"},
+    {"name": "design_green", "value": "松绿"},
+    {"name": "design_red", "value": "石榴红"},
+    {"name": "design_amber", "value": "琥珀"},
+    {"name": "design_recent", "value": "最近搜索"},
+    {"name": "design_manage_history", "value": "管理最近搜索"},
+    {"name": "design_clear_history", "value": "清空最近搜索？"},
+    {"name": "design_clear", "value": "清空"},
+    {"name": "design_done", "value": "完成"},
+    {"name": "design_cancel", "value": "取消"},
+    {"name": "design_remove", "value": "移除"},
+    {"name": "design_search", "value": "搜索"},
+    {"name": "design_delete", "value": "删除"},
+    {"name": "design_search_term", "value": "搜索%1$s"},
+    {"name": "design_remove_term", "value": "移除%1$s"}
+  ]
+}

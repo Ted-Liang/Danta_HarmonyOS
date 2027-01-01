@@ -1,0 +1,21 @@
+{
+  "string": [
+    {"name": "design_blue", "value": "オーシャンブルー"},
+    {"name": "design_violet", "value": "バイオレット"},
+    {"name": "design_lake", "value": "レイクブルー"},
+    {"name": "design_green", "value": "パイングリーン"},
+    {"name": "design_red", "value": "ガーネット"},
+    {"name": "design_amber", "value": "アンバー"},
+    {"name": "design_recent", "value": "最近の検索"},
+    {"name": "design_manage_history", "value": "検索履歴を管理"},
+    {"name": "design_clear_history", "value": "検索履歴を消去しますか？"},
+    {"name": "design_clear", "value": "消去"},
+    {"name": "design_done", "value": "完了"},
+    {"name": "design_cancel", "value": "キャンセル"},
+    {"name": "design_remove", "value": "削除"},
+    {"name": "design_search", "value": "検索"},
+    {"name": "design_delete", "value": "削除"},
+    {"name": "design_search_term", "value": "「%1$s」を検索"},
+    {"name": "design_remove_term", "value": "「%1$s」を削除"}
+  ]
+}

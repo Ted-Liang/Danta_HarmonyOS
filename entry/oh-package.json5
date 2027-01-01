@@ -1,0 +1,13 @@
+{
+  "name": "entry",
+  "version": "0.1.0",
+  "dependencies": {
+    "core": "file:../core",
+    "design": "file:../design",
+    "identity": "file:../identity",
+    "academic": "file:../academic",
+    "campus": "file:../campus",
+    "forum": "file:../forum",
+    "reviews": "file:../reviews"
+  }
+}

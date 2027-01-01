@@ -1,0 +1,21 @@
+{
+  "string": [
+    {"name": "design_blue", "value": "Ocean blue"},
+    {"name": "design_violet", "value": "Violet"},
+    {"name": "design_lake", "value": "Lake blue"},
+    {"name": "design_green", "value": "Pine green"},
+    {"name": "design_red", "value": "Garnet"},
+    {"name": "design_amber", "value": "Amber"},
+    {"name": "design_recent", "value": "Recent searches"},
+    {"name": "design_manage_history", "value": "Manage recent searches"},
+    {"name": "design_clear_history", "value": "Clear search history?"},
+    {"name": "design_clear", "value": "Clear"},
+    {"name": "design_done", "value": "Done"},
+    {"name": "design_cancel", "value": "Cancel"},
+    {"name": "design_remove", "value": "Remove"},
+    {"name": "design_search", "value": "Search"},
+    {"name": "design_delete", "value": "Delete"},
+    {"name": "design_search_term", "value": "Search for %1$s"},
+    {"name": "design_remove_term", "value": "Remove %1$s"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "shortcuts": [
+    {
+      "shortcutId": "fudan_qr",
+      "label": "$string:entry_code_title",
+      "icon": "$media:mark",
+      "wants": [
+        {
+          "bundleName": "com.fduhole.danxi.ark",
+          "moduleName": "entry",
+          "abilityName": "EntryAbility",
+          "parameters": {
+            "danxi.shortcut": "fudan_qr"
+          }
+        }
+      ]
+    }
+  ]
+}

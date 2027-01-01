@@ -1,0 +1,10 @@
+{
+  "module": {
+    "name": "forum",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet"
+    ]
+  }
+}

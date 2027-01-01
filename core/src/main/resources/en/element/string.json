@@ -1,0 +1,26 @@
+{
+  "string": [
+    {"name": "core_timeout", "value": "Connection timed out"},
+    {"name": "core_offline", "value": "Couldn’t connect to the service"},
+    {"name": "core_success", "value": "Success"},
+    {"name": "core_sign_in", "value": "Sign in again"},
+    {"name": "core_unavailable", "value": "Service temporarily unavailable"},
+    {"name": "core_empty", "value": "The service returned an empty response"},
+    {"name": "core_invalid", "value": "Unexpected response format"},
+    {"name": "core_clear_draft", "value": "Couldn’t remove the draft"},
+    {"name": "core_save_draft", "value": "Couldn’t save your draft. Check available storage."},
+    {"name": "core_campus", "value": "Connect to the campus network or sign in with Fudan UIS."},
+    {"name": "core_verify_action", "value": "Verify identity"},
+    {"name": "core_login_action", "value": "Sign in again"},
+    {"name": "core_failed", "value": "Couldn’t complete the request. Try again later."},
+    {"name": "core_weekdays", "value": "Mon Tue Wed Thu Fri Sat Sun"},
+    {"name": "core_days", "value": "M T W T F S S"},
+    {"name": "core_date", "value": "%1$d/%2$d"},
+    {"name": "core_day", "value": "%1$d"},
+    {"name": "core_dates", "value": "%1$s – %2$s"},
+    {"name": "core_year", "value": "%1$d"},
+    {"name": "core_month", "value": "%1$d"},
+    {"name": "core_full_date", "value": "%2$s/%1$d"},
+    {"name": "core_join", "value": ", "}
+  ]
+}

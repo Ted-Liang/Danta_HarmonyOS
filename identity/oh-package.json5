@@ -1,0 +1,9 @@
+{
+  "name": "identity",
+  "version": "0.1.0",
+  "main": "Index.ets",
+  "dependencies": {
+    "core": "file:../core",
+    "design": "file:../design"
+  }
+}

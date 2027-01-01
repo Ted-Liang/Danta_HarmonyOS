@@ -1,0 +1,10 @@
+{
+  "module": {
+    "name": "identity",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet"
+    ]
+  }
+}

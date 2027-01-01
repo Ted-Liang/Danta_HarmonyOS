@@ -1,0 +1,30 @@
+{
+  "color": [
+    { "name": "dx_bar_glass", "value": "#A6F1F3F5" },
+    { "name": "dx_background", "value": "#F1F3F5" },
+    { "name": "dx_surface", "value": "#FFFFFF" },
+    { "name": "dx_field", "value": "#EBEDF0" },
+    { "name": "dx_ink", "value": "#191B20" },
+    { "name": "dx_secondary", "value": "#5D6573" },
+    { "name": "dx_separator", "value": "#1A162443" },
+    { "name": "dx_positive", "value": "#007D51" },
+    { "name": "dx_negative", "value": "#BF3031" },
+    { "name": "dx_available", "value": "#D6EDE4" },
+    { "name": "dx_occupied", "value": "#F7E4E5" },
+    { "name": "dx_accent_ink", "value": "#FFFFFF" },
+    { "name": "dx_strong_secondary", "value": "#262932" },
+    { "name": "dx_strong_separator", "value": "#9A9FA6" },
+    { "name": "dx_blue", "value": "#0A59F7" },
+    { "name": "dx_blue_tint", "value": "#DFE9FF" },
+    { "name": "dx_violet", "value": "#7344BE" },
+    { "name": "dx_violet_tint", "value": "#EFE5FF" },
+    { "name": "dx_lake", "value": "#00689D" },
+    { "name": "dx_lake_tint", "value": "#DCEFFB" },
+    { "name": "dx_green", "value": "#00795B" },
+    { "name": "dx_green_tint", "value": "#D5F2E8" },
+    { "name": "dx_red", "value": "#AF353F" },
+    { "name": "dx_red_tint", "value": "#FBE4E6" },
+    { "name": "dx_amber", "value": "#955000" },
+    { "name": "dx_amber_tint", "value": "#FDEBD9" }
+  ]
+}

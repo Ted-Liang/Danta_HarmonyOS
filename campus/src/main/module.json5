@@ -1,0 +1,10 @@
+{
+  "module": {
+    "name": "campus",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet"
+    ]
+  }
+}

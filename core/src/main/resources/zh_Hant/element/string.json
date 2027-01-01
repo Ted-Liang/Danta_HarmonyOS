@@ -1,0 +1,26 @@
+{
+  "string": [
+    {"name": "core_timeout", "value": "連接超時"},
+    {"name": "core_offline", "value": "無法連接服務"},
+    {"name": "core_success", "value": "請求成功"},
+    {"name": "core_sign_in", "value": "請重新登錄"},
+    {"name": "core_unavailable", "value": "服務暫時無法處理請求"},
+    {"name": "core_empty", "value": "服務返回的內容爲空"},
+    {"name": "core_invalid", "value": "返回內容格式有誤"},
+    {"name": "core_clear_draft", "value": "草稿清理失敗"},
+    {"name": "core_save_draft", "value": "草稿保存失敗，請檢查存儲空間"},
+    {"name": "core_campus", "value": "當前網絡無法直連，請連接校園網或先登錄復旦 UIS"},
+    {"name": "core_verify_action", "value": "驗證身份"},
+    {"name": "core_login_action", "value": "重新登入"},
+    {"name": "core_failed", "value": "操作未完成，請稍後重試"},
+    {"name": "core_weekdays", "value": "週一 週二 週三 週四 週五 週六 週日"},
+    {"name": "core_days", "value": "一 二 三 四 五 六 日"},
+    {"name": "core_date", "value": "%1$d月%2$d日"},
+    {"name": "core_day", "value": "%1$d日"},
+    {"name": "core_dates", "value": "%1$s 至 %2$s"},
+    {"name": "core_year", "value": "%1$d年"},
+    {"name": "core_month", "value": "%1$d月"},
+    {"name": "core_full_date", "value": "%1$d年%2$s"},
+    {"name": "core_join", "value": "、"}
+  ]
+}
